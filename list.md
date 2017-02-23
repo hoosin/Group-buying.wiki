@@ -7,13 +7,13 @@
     <tr>
         <td>hoosin</td>
 	<td>
-         - Posters - 24"x36" / Launch
+         # Posters - 24"x36" / Launch
 
-         - Sticker Packs - Sticker Pack Four
+         # Sticker Packs - Sticker Pack Four
 
-         - Atom And Electron Sticker Pack - Atom and Electron Sticker Pack
+         # Atom And Electron Sticker Pack - Atom and Electron Sticker Pack
 
-         - Arctocat - Linear/Men's Large</td>
+         # Arctocat - Linear/Men's Large</td>
         <td>55</td>
     </tr>
  <tr>
