@@ -1,4 +1,4 @@
-<table class="table table-bordered table-striped table-condensed">
+<table class="table">
     <tr>
         <td>ID</td>
 	<td>goods</td>
